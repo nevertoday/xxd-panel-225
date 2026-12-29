@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 225｜Office-Object Hand-Drawn Collage: retells the meaning and mood of a photo as a hand-made visual-diary collage built mainly from everyday office things — sticky notes, folders, paper clips, tape, rulers, staples, receipts, envelopes, labels, pens, stamps, paper corners and memo scraps — used as metaphors rather than decoration, mixed with a little hand-drawn subject, fine line, watercolour and coloured pencil, with visible cut edges and paper texture, light colours lifted from the photo on pale paper, generous white space and a few handwritten notes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-225 or asks for stationery collage, sticky-note and paper-clip visual diary or office-object editorial illustration from a photo.",
+  "skill_description": "XXD Panel 225｜Notes and Paper Clips · Mixed-Media Collage · Mood Board: retells the meaning and mood of a photo as a hand-made visual-diary collage built mainly from everyday office things — sticky notes, folders, paper clips, tape, rulers, staples, receipts, envelopes, labels, pens, stamps, paper corners and memo scraps — used as metaphors rather than decoration, mixed with a little hand-drawn subject, fine line, watercolour and coloured pencil, with visible cut edges and paper texture, light colours lifted from the photo on pale paper, generous white space and a few handwritten notes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-225 or asks for stationery collage, sticky-note and paper-clip visual diary or office-object editorial illustration from a photo. Formerly Office-Object Hand-Drawn Collage.",
   "short_description": "便签与回形针·混合媒介拼贴·灵感板：用便签、回形针、胶带和纸片把照片写成一页视觉日记",
   "zh-CN": {
     "name": "便签与回形针·混合媒介拼贴·灵感板",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Office-Object Hand-Drawn Collage",
+    "name": "Notes and Paper Clips · Mixed-Media Collage · Mood Board",
+    "old_name": "Office-Object Hand-Drawn Collage",
+    "open": "Who would expect paper clips and sticky notes to share a sheet with a lounging leopard? Office supplies build a collage board around the photo.",
+    "points": [
+      {
+        "title": "Paws rest right on the file box",
+        "text": "In the cat image, the black-and-white cat's front paws rest on a bamboo pole. The finished image swaps the pole for a sage-green file box, with a handwritten label framed on the front; the paws still rest on the edge. That link makes the cat look as if it's peeking out of the box, so the stationery around it feels at home.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "Skip the trunk, keep the paw prints",
+        "text": "There's no need to copy the heavy background. In the leopard image, the trunk is gone, replaced beneath the leopard by green paper, fine lines and a light wash. White paper shows beneath the front paws and along the bottom, with a diagonal trail of black paw prints. Without the dark wood, the front paws look crisp, and the prints lead your eye to the leopard.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "Write it in three steps. Pick a set of office bits, such as sticky notes and paper clips; borrow the original photo's colours to tint paper scraps, leaving a pale paper base; then connect the main subject to the stationery so the whole image feels joined up.",
+    "trick_prompt": "Hand-drawn collage on a pale paper base, watercolour with fine-line drawing for the subject, with sticky notes, paper clips and tape; tint paper scraps with colours from the original photo, overlap the subject and stationery, leave plenty of white space.",
+    "when": "Choose a casual photo with clean colours: coffee and biscuits, a cat lying down, an old street while travelling, or a wheat field at dusk.",
     "tagline": "Retells a photo as a visual diary page made of sticky notes, paper clips, tape and paper scraps.",
     "look": "The picture is built mostly from familiar office things: sticky notes, folders, paper clips, tape, rulers, staples, receipts, envelopes, labels, pens, stamps and torn paper corners. They are not decoration but stand in for the subject, relationships and mood of your photo, joined by a little hand-drawn subject, fine linework, watercolour, coloured pencil and handwriting. Paper pieces keep their cut edges and texture, the subject and objects are staggered and off-centre, and wide white space is left around them. Colours are the memorable ones from the photo, brightened and cleaned, laid on pale paper. A few short notes are written in the white space or along the paper edges.",
     "traits": ["Sticky notes and clips", "Objects as metaphor", "Hand-drawn collage", "Mixed media", "Visual diary"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "事務用品の手描きコラージュ",
-    "tagline": "付箋、クリップ、テープ、紙片で、写真を一頁の視覚日記に書き直します。",
+    "name": "付箋とクリップ・ミクストメディアコラージュ・ムードボード",
+    "old_name": "事務用品の手描きコラージュ",
+    "open": "クリップと付箋紙が、寝そべるヒョウと同じ紙の上にぎゅっと収まっています。オフィス文具で、写真をコラージュボードに仕立てています。",
+    "points": [
+      {
+        "title": "猫の前足がファイルボックスに",
+        "text": "元の写真では、ハチワレ猫の前足が竹の棒にかかっています。絵では竹の棒を灰緑色のファイルボックスに替え、文字が書かれたラベル枠をはめています。猫の前足はそのまま縁に乗っています。こうつなぐと、猫が箱から顔をのぞかせているように見え、まわりの文具も貼りつけただけには見えません。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "幹を省いて、足あとを並べる",
+        "text": "重たい背景はそのまま写さなくて大丈夫です。ヒョウの絵では幹を省き、緑の紙片と細い線、淡い色で下をまとめています。前足の下と画面の下辺には白い紙を見せ、黒い足あとを斜めに並べています。暗い木がなくなって前足がすっきり見え、足あとが視線をヒョウへ導きます。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "3つに分けて書けば大丈夫です。まず、付箋やクリップなど、使う文具を決めます。次に、元の写真の色を借りて紙片を染め、明るい紙の地を残します。最後に、主役と文具を触れ合わせると、絵全体がばらばらに見えません。",
+    "trick_prompt": "明るい紙色の地の手描きコラージュ。水彩と細い線で主役を描き、付箋、クリップ、テープを添える。元の写真の色で紙片を染め、主役と文具を重ね合わせ、余白を多く残す。",
+    "when": "色がすっきりした何気ない写真に。コーヒーとクッキー、寝そべる猫、旅先の古い街並み、夕暮れの麦畑などに使えます。",
+    "tagline": "付箋やクリップ、テープ、紙片を使って、写真を1枚のビジュアル日記に仕立て直します。",
     "look": "画面はおもにオフィスでおなじみの物でできています。付箋、フォルダー、クリップ、テープ、定規、ホチキスの針、レシート、封筒、ラベル、ペン、スタンプ、紙の端切れ。それらは飾りではなく、写真の主役や関係、気分をたとえるために使われ、少しの手描きの主役、細い線描、水彩、色鉛筆、手書きの跡が加わります。紙片には切り口や紙の目が残り、主役と物はずらして片寄せに置かれ、まわりに広い余白が取られます。色は写真で印象的な数色を明るく澄ませ、淡い紙色の上に置きます。余白や紙片の縁に短いメモがいくつか書かれます。",
-    "traits": ["付箋とクリップ", "物によるたとえ", "手描きコラージュ", "ミクストメディア", "視覚日記"],
+    "traits": ["付箋とクリップ", "小物で気持ちを語る", "手描きコラージュ", "ミクストメディア", "ビジュアル日記"],
     "good": [
       "少し気分や物語のある日常：残業後の窓の外、出張、ひとりのランチ",
       "仕事や勉強、暮らしの場面：机、カフェ、通勤路、会議の合間",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "사무용품 손그림 콜라주",
-    "tagline": "메모지, 클립, 테이프, 종이 조각으로 사진을 한 페이지의 시각 일기로 다시 씁니다.",
+    "name": "메모지와 클립 · 혼합 매체 콜라주 · 영감 보드",
+    "old_name": "사무용품 손그림 콜라주",
+    "open": "클립과 메모지가 엎드린 표범 한 마리와 같은 종이에 모였어요. 사무용품을 활용해 사진을 콜라주 보드로 꾸몄어요.",
+    "points": [
+      {
+        "title": "고양이 발이 파일 상자에 걸쳤어요",
+        "text": "원본 사진에서 젖소무늬 고양이의 앞발은 대나무 막대에 걸쳐 있어요. 완성된 그림에서는 대나무 막대가 회녹색 파일 상자로 바뀌고, 상자에는 글자가 적힌 라벨 틀이 들어가 있어요. 고양이 발은 그대로 가장자리에 놓였어요. 이렇게 이어 주니 고양이가 상자에서 고개를 내민 듯하고, 주변 문구류도 억지로 붙인 것처럼 보이지 않아요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "나무줄기는 빼고 발자국은 남겨요",
+        "text": "묵직한 배경을 그대로 옮길 필요는 없어요. 표범 그림에서는 나무줄기를 빼고, 아래에 녹색 종잇조각과 가는 선, 옅은 채색을 깔았어요. 앞발 아래와 밑단에는 흰 종이가 드러나고, 검은 발자국이 비스듬히 이어져요. 어두운 나무가 빠지니 앞발이 또렷하고, 발자국은 시선을 표범 쪽으로 이끌어요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "세 단계면 돼요. 먼저 메모지와 클립처럼 사무용 소품을 한 묶음 정해요. 다음으로 원본 사진의 색을 빌려 종잇조각을 물들이고, 밝은 종이 바탕은 남겨 둬요. 마지막으로 주인공과 문구류가 서로 맞닿게 하면 그림 전체가 흩어져 보이지 않아요.",
+    "trick_prompt": "밝은 종이 바탕의 손그림 콜라주, 수채화와 가는 선으로 주인공 표현, 메모지와 클립과 테이프 배치, 원본 사진의 색으로 종잇조각을 물들이고, 주인공과 문구류를 겹쳐 놓으며 여백 많이 남기기.",
+    "when": "색이 깔끔한 일상 사진을 골라요. 커피와 비스킷, 엎드린 고양이, 여행지의 오래된 거리나 해 질 무렵의 밀밭이 잘 어울려요.",
+    "tagline": "메모지와 클립, 테이프, 종잇조각으로 사진을 한 페이지의 비주얼 다이어리로 다시 꾸며요.",
     "look": "화면은 주로 사무실에서 흔히 보는 물건으로 짜입니다. 메모지, 파일 폴더, 클립, 테이프, 자, 스테이플러 심, 영수증, 봉투, 라벨, 펜, 도장, 종이 귀퉁이. 이것들은 장식이 아니라 사진 속 주인공과 관계, 감정을 빗대는 데 쓰이고, 여기에 약간의 손그림 주인공, 가는 선묘, 수채, 색연필, 손글씨 흔적이 더해집니다. 종이 조각에는 오린 가장자리와 종이결이 남고, 주인공과 물건은 엇갈리게 한쪽으로 놓이며 주변에 넓은 여백을 둡니다. 색은 사진에서 기억에 남는 몇 가지를 밝고 맑게 다듬어 옅은 종이색 위에 얹습니다. 여백이나 종이 가장자리에 짧은 메모 몇 줄이 적힙니다.",
-    "traits": ["메모지와 클립", "사물 은유", "손그림 콜라주", "혼합 재료", "시각 일기"],
+    "traits": ["메모지와 클립", "사물로 전하는 이야기", "손그림 콜라주", "혼합 매체", "비주얼 다이어리"],
     "good": [
       "작은 감정이나 이야기가 있는 일상: 야근 후 창밖, 출장길, 혼자 먹는 점심",
       "일, 공부, 생활의 장면: 책상, 카페, 출근길, 회의 사이 쉬는 시간",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "كولاج يدوي من أدوات المكتب",
-    "tagline": "يعيد سرد الصورة صفحةً من يوميات بصرية مصنوعة من ورق الملاحظات والمشابك والشريط اللاصق وقصاصات الورق.",
+    "name": "ملاحظات ومشابك ورق · كولاج بوسائط مختلطة · لوحة إلهام",
+    "old_name": "كولاج يدوي من أدوات المكتب",
+    "open": "مشابك ورق وملاحظات لاصقة ونمر مرقّط ممدّد، كلّها على ورقة واحدة. استُخدمت أدوات مكتبية لتكوين لوحة كولاج حول الصورة.",
+    "points": [
+      {
+        "title": "كفّا القطة على علبة الملفات",
+        "text": "في صورة القطة الأصلية، تستند كفّا القطة ذات اللونين الأبيض والأسود إلى قضيب من الخيزران. في العمل النهائي، استُبدل القضيب بعلبة ملفات بلون أخضر رمادي، وعلى العلبة إطار بطاقة مدمج كُتبت عليه كلمات. بقيت كفّا القطة مستندتين إلى الحافة. هكذا تبدو القطة كأنها تطل من العلبة، وتنسجم الأدوات المكتبية من حولها مع المشهد.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "أثر كفوف بلا جذع شجرة",
+        "text": "ليس من الضروري نقل الخلفية الثقيلة كما هي. في صورة النمر المرقّط، حُذف جذع الشجرة، ووُضعت تحته قصاصات ورق خضراء وخطوط دقيقة ولمسات لونية خفيفة. يظهر الورق الأبيض تحت الكف الأمامية وعند الحافة السفلية، وتظهر آثار كفوف سوداء مصطفّة على خط مائل. من دون الخشب الداكن، تبدو الكف الأمامية واضحة، وتوجّه آثار الكفوف النظر إلى النمر.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "يمكن صياغة الفكرة في ثلاث خطوات. اختر أولاً مجموعة من الأدوات المكتبية الصغيرة، مثل الملاحظات اللاصقة ومشابك الورق؛ ثم لوّن قصاصات الورق بألوان الصورة الأصلية، مع ترك أرضية فاتحة؛ وأخيراً اجعل العنصر الرئيسي يلامس الأدوات المكتبية، فتبدو الصورة متماسكة.",
+    "trick_prompt": "كولاج مرسوم يدوياً على أرضية ورقية فاتحة، ألوان مائية مع رسم بخطوط دقيقة للعنصر الرئيسي، أضف ملاحظات لاصقة ومشابك ورق وشريطاً لاصقاً؛ لوّن قصاصات الورق بألوان الصورة الأصلية، واجعل العنصر الرئيسي والأدوات المكتبية متراكبة، واترك مساحة فارغة واسعة.",
+    "when": "اختر صوراً عفوية بألوان صافية: قهوة وبسكويت، قطة ممدّدة، شارع قديم في رحلة، أو حقل قمح عند الغروب.",
+    "tagline": "يحوّل الصورة إلى صفحة من يوميات بصرية، مستخدماً ملاحظات لاصقة ومشابك ورق وشريطاً لاصقاً وقصاصات ورق.",
     "look": "تُبنى الصورة أساساً من أشياء مكتبية مألوفة: أوراق ملاحظات لاصقة، ملفات، مشابك ورق، شريط لاصق، مساطر، دبابيس تدبيس، إيصالات، أظرف، بطاقات، أقلام، أختام، وزوايا ورق ممزقة. ليست زينة، بل تقوم مقام العنصر الرئيسي وعلاقاته ومزاجه في صورتك، وينضم إليها قليل من الرسم اليدوي والخطوط الرفيعة والألوان المائية والأقلام الملونة وخط اليد. تحتفظ القصاصات بحوافها المقصوصة وملمسها، ويتوزع العنصر والأشياء بتدرّج بعيداً عن المركز، مع فراغ أبيض واسع حولها. الألوان هي أبرز ألوان الصورة بعد تفتيحها وتنقيتها، على ورق فاتح. وتُكتب ملاحظات قصيرة قليلة في الفراغ أو على حواف الورق.",
-    "traits": ["ملاحظات لاصقة ومشابك", "الأشياء استعارةً", "كولاج مرسوم باليد", "وسائط مختلطة", "يوميات بصرية"],
+    "traits": ["ملاحظات لاصقة ومشابك ورق", "أشياء تنوب عن المعنى", "كولاج مرسوم يدوياً", "وسائط مختلطة", "يوميات بصرية"],
     "good": [
       "لحظات يومية فيها مزاج أو حكاية صغيرة: المنظر بعد عمل متأخر، رحلة عمل، غداء منفرد",
       "مشاهد من العمل والدراسة والحياة: مكتب، مقهى، طريق التنقل، استراحة بين اجتماعين",

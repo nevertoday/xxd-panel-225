@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 225｜Office-Object Hand-Drawn Collage
+# XXD Panel 225｜Notes and Paper Clips · Mixed-Media Collage · Mood Board
 
 **Retells a photo as a visual diary page made of sticky notes, paper clips, tape and paper scraps.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Who would expect paper clips and sticky notes to share a sheet with a lounging leopard? Office supplies build a collage board around the photo.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Paws rest right on the file box"><br><strong>Paws rest right on the file box</strong><br>In the cat image, the black-and-white cat's front paws rest on a bamboo pole. The finished image swaps the pole for a sage-green file box, with a handwritten label framed on the front; the paws still rest on the edge. That link makes the cat look as if it's peeking out of the box, so the stationery around it feels at home.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Skip the trunk, keep the paw prints"><br><strong>Skip the trunk, keep the paw prints</strong><br>There's no need to copy the heavy background. In the leopard image, the trunk is gone, replaced beneath the leopard by green paper, fine lines and a light wash. White paper shows beneath the front paws and along the bottom, with a diagonal trail of black paw prints. Without the dark wood, the front paws look crisp, and the prints lead your eye to the leopard.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Write it in three steps. Pick a set of office bits, such as sticky notes and paper clips; borrow the original photo's colours to tint paper scraps, leaving a pale paper base; then connect the main subject to the stationery so the whole image feels joined up.
+
+Copy this line:
+
+> Hand-drawn collage on a pale paper base, watercolour with fine-line drawing for the subject, with sticky notes, paper clips and tape; tint paper scraps with colours from the original photo, overlap the subject and stationery, leave plenty of white space.
+
+**When to use it:** Choose a casual photo with clean colours: coffee and biscuits, a cat lying down, an old street while travelling, or a wheat field at dusk.
+
+**Formerly:** Office-Object Hand-Drawn Collage<br>**Keywords:** Sticky notes and clips · Objects as metaphor · Hand-drawn collage · Mixed media · Visual diary
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 225 prompt.
 
-- **What it looks like:** The picture is built mostly from familiar office things: sticky notes, folders, paper clips, tape, rulers, staples, receipts, envelopes, labels, pens, stamps and torn paper corners. They are not decoration but stand in for the subject, relationships and mood of your photo, joined by a little hand-drawn subject, fine linework, watercolour, coloured pencil and handwriting. Paper pieces keep their cut edges and texture, the subject and objects are staggered and off-centre, and wide white space is left around them. Colours are the memorable ones from the photo, brightened and cleaned, laid on pale paper. A few short notes are written in the white space or along the paper edges.
-- **Keywords:** Sticky notes and clips · Objects as metaphor · Hand-drawn collage · Mixed media · Visual diary
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
